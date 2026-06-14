@@ -1,3 +1,9 @@
+CREATE DATABASE IF NOT EXISTS activity_system
+  DEFAULT CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;
+
+USE activity_system;
+
 CREATE TABLE users (
   id BIGINT PRIMARY KEY AUTO_INCREMENT,
   username VARCHAR(40) NOT NULL UNIQUE,
@@ -56,4 +62,3 @@ CREATE TABLE favorites (
   CONSTRAINT fk_favorite_user FOREIGN KEY (user_id) REFERENCES users(id),
   CONSTRAINT fk_favorite_activity FOREIGN KEY (activity_id) REFERENCES activities(id)
 );
-
