@@ -8,6 +8,17 @@
 | B 同学 | 活动发布、编辑、删除、活动列表和详情 | feature/activity-crud |
 | C 同学 | 报名、评论、收藏、数据可视化、AI 文案接口 | feature/registration, feature/comment-favorite, feature/dashboard-ai |
 
+## 四模块分支展示
+
+如果需要按 4 个模块分别推送到 GitHub，可以使用下面 4 个分支：
+
+| 模块 | 分支 | 内容 |
+| --- | --- | --- |
+| 用户管理模块 | feature/user-module | 注册、登录、JWT、个人信息 |
+| 活动管理模块 | feature/activity-module | 发布、编辑、删除、列表、详情 |
+| 报名互动模块 | feature/interaction-module | 报名、报名信息、评论、收藏 |
+| 数据与 AI 模块 | feature/dashboard-ai-module | 统计看板、ECharts、DeepSeek 文案生成 |
+
 ## 分支规范
 
 - main: 最终稳定版本
@@ -51,4 +62,3 @@ feat: add activity registration
 fix: prevent duplicate registration
 docs: add api document
 ```
-
