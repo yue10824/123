@@ -33,5 +33,17 @@ Default API base URL: `http://localhost:8080/api`.
 
 - Default database is H2 in-memory for easy demo.
 - MySQL DDL is in `docs/database.sql`.
-- Optional AI API is implemented as a mock endpoint by default. Add a real provider key later if needed.
+- AI copywriting uses DeepSeek when `DEEPSEEK_API_KEY` is configured, and falls back to local demo text when it is not configured.
 
+## DeepSeek AI
+
+PowerShell:
+
+```powershell
+$env:DEEPSEEK_API_KEY="your_new_deepseek_api_key"
+$env:DEEPSEEK_MODEL="deepseek-v4-flash"
+cd backend
+mvn spring-boot:run
+```
+
+Do not commit API keys into code or documentation.

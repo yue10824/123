@@ -50,5 +50,25 @@ Base URL: `http://localhost:8080/api`
 | 方法 | 地址 | 说明 |
 | --- | --- | --- |
 | GET | /stats/overview | 数据可视化统计 |
-| POST | /ai/activity-copy | AI 活动文案生成 |
+| POST | /ai/activity-copy | DeepSeek AI 活动文案生成 |
+
+## DeepSeek 配置
+
+后端通过环境变量读取 DeepSeek API Key，不要把 Key 写入代码。
+
+PowerShell:
+
+```powershell
+$env:DEEPSEEK_API_KEY="your_new_deepseek_api_key"
+$env:DEEPSEEK_MODEL="deepseek-v4-flash"
+```
+
+默认配置：
+
+| 配置 | 默认值 |
+| --- | --- |
+| DEEPSEEK_BASE_URL | https://api.deepseek.com |
+| DEEPSEEK_MODEL | deepseek-v4-flash |
+
+如果没有配置 `DEEPSEEK_API_KEY`，接口会返回本地模拟文案，方便演示。
 
